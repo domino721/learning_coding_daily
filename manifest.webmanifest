@@ -1,0 +1,36 @@
+{
+  "name": "CodeHunch · 코드감 - AI 시대, 코드 읽는 눈 키우기",
+  "short_name": "CodeHunch",
+  "lang": "ko",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#1a1713",
+  "theme_color": "#f5f1e8",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "scope": "."
+}
