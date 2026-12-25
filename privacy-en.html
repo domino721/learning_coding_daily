@@ -1,0 +1,401 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="theme-color" content="#244d3b" />
+    <link rel="icon" href="./icon.svg" />
+    <title>CodeHunch Privacy Policy</title>
+    <!-- WB-422 (REQ-033): the English translation of public/privacy.html, opened from the stats switch when the
+         app is in English (brand.privacyPolicyUrlEn). Same rules as the Korean page: no script, font or image
+         from anywhere else (tests/test_privacy_page.py checks every public/privacy-*.html). When the Korean
+         policy changes, change this page in the same commit. -->
+    <style>
+      :root {
+        color-scheme: light dark;
+        --page: #f7f8f4;
+        --surface: #fff;
+        --text: #223c31;
+        --muted: #627064;
+        --border: #e3e9e1;
+        --accent: #275c43;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --page: #1e1e1e;
+          --surface: #252526;
+          --text: #d4d4d4;
+          --muted: #ababab;
+          --border: #3c3c3c;
+          --accent: #9cdcfe;
+        }
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: var(--page);
+        color: var(--text);
+        font:
+          16px/1.7 -apple-system,
+          BlinkMacSystemFont,
+          "Apple SD Gothic Neo",
+          "Noto Sans KR",
+          sans-serif;
+        overflow-wrap: anywhere;
+      }
+      main {
+        max-width: 720px;
+        margin: 0 auto;
+        padding: 24px 16px 48px;
+      }
+      h1 {
+        font-size: 1.5rem;
+        line-height: 1.35;
+        margin: 0 0 4px;
+      }
+      h2 {
+        font-size: 1.1rem;
+        margin: 32px 0 8px;
+        padding-top: 16px;
+        border-top: 1px solid var(--border);
+      }
+      p,
+      li,
+      dd {
+        margin: 0 0 8px;
+      }
+      ul {
+        padding-left: 1.2em;
+      }
+      dl {
+        margin: 0;
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 8px;
+        padding: 12px 14px;
+      }
+      dt {
+        font-weight: 600;
+      }
+      dd {
+        margin-left: 0;
+        color: var(--muted);
+      }
+      a {
+        color: var(--accent);
+      }
+      .meta {
+        color: var(--muted);
+        margin-bottom: 16px;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>CodeHunch Privacy Policy</h1>
+      <p class="meta">
+        Effective December 15, 2026 ·
+        <a href="./privacy.html">한국어</a>
+      </p>
+      <p>
+        This page is an English translation of the Korean privacy policy. If the
+        two differ, the Korean version applies.
+      </p>
+      <p>
+        CodeHunch (Korean name 코드감, formerly 매일코딩 “Maeil Coding”; the
+        “Service”) is a learning service where you solve code-reading problems
+        on the website and in the Android and iPhone apps. This policy explains
+        what information the Service keeps and where, what it sends to its
+        server, and how you can turn that off.
+      </p>
+
+      <h2 id="device">1. Your learning records stay on your device</h2>
+      <ul>
+        <li>
+          Learning records such as the problems you solved, the answers you
+          typed, your progress and your review schedule are stored only in the
+          phone or browser you are using. The Service does not receive these
+          records.
+        </li>
+        <li>
+          There is no sign-up, and the Service does not collect your name, email
+          address or phone number.
+        </li>
+        <li>
+          Backup files are created and kept by you, and they are never sent to
+          the Service.
+        </li>
+        <li>Promo codes are checked only on your device and are not sent.</li>
+      </ul>
+
+      <h2 id="statistics">2. Learning statistics we send</h2>
+      <p>
+        To improve problem difficulty, explanations and review timing, each time
+        you finish a problem or a lecture the results below are sent to the
+        Service’s statistics server. If you are offline, they are kept on your
+        device and sent once you are connected.
+      </p>
+      <dl>
+        <dt>Statistics number</dt>
+        <dd>
+          A random number created on your device. It is a pseudonymous number
+          used to link statistics from the same device. It is different from the
+          number in your learning records and never appears on screen or in
+          backup files.
+        </dd>
+        <dt>When you finish a problem</dt>
+        <dd>
+          Track; problem ID and version; problem type and answer mode (choosing
+          an option or typing an answer); whether it was a new problem or a
+          review; result (correct, incorrect, or finished after viewing the
+          explanation); number of attempts; number of hints; whether you got it
+          right without help; time taken (seconds); for multiple-choice
+          problems, the number of the option you chose when you first answered
+          incorrectly; days passed since you last solved that problem; how many
+          times in a row you had answered it correctly before; the date; and
+          which set of the day it was
+        </dd>
+        <dt>When you finish a lecture</dt>
+        <dd>Track; lecture ID and version; the date</dd>
+        <dt>Sent along with them</dt>
+        <dd>
+          App version; platform (web, Android or iPhone); recommendation rule
+          version; experiment group (currently unused and left empty)
+        </dd>
+      </dl>
+      <p>
+        Learning statistics are processed without consent. Because they are
+        needed to provide and improve the learning service, they are processed
+        under Article 15(1)4 (performance of a contract) of the Personal
+        Information Protection Act of the Republic of Korea. No information is
+        processed on the basis of consent.
+      </p>
+
+      <h2 id="never">3. Information we never send</h2>
+      <ul>
+        <li>The characters of the answers you type</li>
+        <li>Name, email address, phone number, contacts or location</li>
+        <li>Advertising identifiers (Android Advertising ID, iPhone IDFA)</li>
+        <li>
+          IP address: the statistics server uses it only to briefly block too
+          many requests and does not store it.
+        </li>
+      </ul>
+
+      <h2 id="purpose">4. Purpose of use</h2>
+      <p>
+        The statistics are used only to improve problems and explanations, to
+        adjust difficulty and review timing, and to find errors. They are not
+        used for advertising or marketing, and they are never sold or given to
+        other companies.
+      </p>
+
+      <h2 id="retention">5. Retention period and deletion</h2>
+      <p>
+        Statistics are kept for <strong>2 years</strong> from the day the server
+        receives them. The server automatically deletes statistics older than 2
+        years every day.
+      </p>
+
+      <h2 id="opt-out">6. How to turn statistics off</h2>
+      <ul>
+        <li>
+          Statistics are on at first. If you turn off ‘Send Learning Statistics’
+          on the ‘Records’ screen, nothing is sent from then on, and statistics
+          not yet sent are deleted from your device as well.
+        </li>
+        <li>Even with it off, you can keep studying and using your records.</li>
+        <li>If you turn it back on, it starts with a new statistics number.</li>
+      </ul>
+
+      <h2 id="rights">
+        7. Requests for access, correction, deletion or suspension
+      </h2>
+      <ul>
+        <li>
+          You may ask at any time to see the information the Service processes
+          about you (access), to correct or delete it (correction and deletion),
+          or to stop processing it (suspension). Send your request to the email
+          address in section 12, and we will reply within 10 days of receiving
+          it.
+        </li>
+        <li>
+          A legal representative or a person you authorize may also make the
+          request for you. In that case, please send a power of attorney with
+          it.
+        </li>
+        <li>
+          The fastest way to stop processing is to turn off ‘Send Learning
+          Statistics’. Once it is off, nothing more is sent (section 6).
+        </li>
+        <li>
+          Statistics already sent: the statistics number is not linked to any
+          name or contact details and never appears on screen, so the Service
+          cannot find, show, correct or delete a particular person’s statistics.
+          Turning statistics off or deleting the app removes the statistics
+          number from your device; statistics sent before then stay on the
+          server and are deleted when the retention period in section 5 (2
+          years) has passed.
+        </li>
+        <li>
+          If you disagree with our reply, you may object by writing to the same
+          email address.
+        </li>
+      </ul>
+
+      <h2 id="transfer">8. Outsourcing and transfer abroad</h2>
+      <dl>
+        <dt>Legal basis for the transfer abroad</dt>
+        <dd>
+          Article 28-8(1)3 of the Personal Information Protection Act of the
+          Republic of Korea (outsourcing of processing and storage abroad
+          necessary to perform a contract). The information is transferred after
+          disclosing the details below in this policy.
+        </dd>
+        <dt>Recipient</dt>
+        <dd>
+          The Workers and D1 services of Cloudflare, Inc. (United States, 101
+          Townsend St., San Francisco, CA 94107,
+          privacyquestions@cloudflare.com)
+        </dd>
+        <dt>Information transferred</dt>
+        <dd>The learning statistics in section 2</dd>
+        <dt>Countries, timing and method of transfer</dt>
+        <dd>
+          The United States (Cloudflare’s headquarters) and the countries in the
+          Asia-Pacific region where Cloudflare chooses to operate data centers.
+          The statistics are sent over an encrypted connection (HTTPS) each time
+          you finish a problem or a lecture, and their storage location is set
+          to data centers in the Asia-Pacific region.
+        </dd>
+        <dt>Purpose and retention period</dt>
+        <dd>The purpose in section 4 and the retention period in section 5</dd>
+        <dt>How to refuse</dt>
+        <dd>
+          If you turn statistics off as described in section 6, nothing is
+          transferred from then on.
+        </dd>
+      </dl>
+      <p>
+        The new problem files that the website and the apps download are served
+        through GitHub Pages (GitHub, Inc., United States). GitHub may keep
+        visit records (such as IP addresses) for security, and the Service does
+        not receive those records.
+      </p>
+
+      <h2 id="security">9. Security measures</h2>
+      <p>To handle learning statistics safely, we do the following.</p>
+      <ul>
+        <li>
+          The apps and the website send statistics only over an encrypted
+          connection (HTTPS).
+        </li>
+        <li>
+          The statistics server only receives statistics and has no feature for
+          reading them back. Statistics can be retrieved only through the
+          operator’s Cloudflare account.
+        </li>
+        <li>
+          Request logging on the statistics server is turned off, and IP
+          addresses are not stored.
+        </li>
+        <li>
+          The server automatically deletes, every day, statistics whose
+          retention period (2 years) has passed.
+        </li>
+      </ul>
+
+      <h2 id="later">10. Advertising and payments</h2>
+      <p>
+        There is currently no advertising and no payment. If advertising or
+        payments are added, this policy will be updated and announced
+        beforehand.
+      </p>
+
+      <h2 id="audience">11. Who the Service is for</h2>
+      <p>
+        The Service is intended for people aged 18 and older. We do not ask your
+        age, and we do not knowingly collect information from children under 14.
+        If you are under 14, please turn off ‘Send Learning Statistics’ on the
+        ‘Records’ screen.
+      </p>
+
+      <h2 id="contact">12. Contact and privacy officer</h2>
+      <p>
+        Privacy officer: the operator of CodeHunch<br />
+        Contact:
+        <a href="mailto:maeilcoding.help@gmail.com"
+          >maeilcoding.help@gmail.com</a
+        >
+      </p>
+      <p>
+        As the privacy officer, the operator personally receives and handles
+        privacy questions and the requests in section 7 at this email address.
+      </p>
+      <p>
+        You can also report or seek advice about a privacy violation from the
+        following Korean agencies.
+      </p>
+      <ul>
+        <li>
+          Personal Information Infringement Report Center (KISA): 118 (no area
+          code), privacy.kisa.or.kr
+        </li>
+        <li>
+          Personal Information Dispute Mediation Committee: 1833-6972,
+          www.kopico.go.kr
+        </li>
+        <li>Supreme Prosecutors’ Office: 1301 (no area code), www.spo.go.kr</li>
+        <li>
+          Korean National Police Agency: 182 (no area code), ecrm.police.go.kr
+        </li>
+      </ul>
+
+      <h2 id="changes">13. Changes to this policy</h2>
+      <p>
+        If this policy changes, the new version will be posted on this page with
+        a new effective date, and if the information sent is expanded, you will
+        be notified in the app first.
+      </p>
+      <p>
+        Changes on December 15, 2026: the information processed, its purpose,
+        the retention period and the methods all stay the same; only the
+        service’s display name changed from ‘매일코딩’ (Maeil Coding) to
+        ‘CodeHunch (코드감)’, including in the privacy officer line in section
+        12.
+      </p>
+      <p>
+        Changes on December 6, 2026: the information processed and the methods
+        stayed the same, and the following explanations were added.
+      </p>
+      <ul>
+        <li>The legal basis for processing learning statistics (section 2)</li>
+        <li>
+          How to request access, correction, deletion or suspension (section 7)
+        </li>
+        <li>
+          The legal basis for the transfer abroad and the countries it goes to
+          (section 8)
+        </li>
+        <li>
+          Security measures (section 9). This section was new, so the sections
+          after it moved down by one.
+        </li>
+        <li>That the operator is the privacy officer (section 12)</li>
+      </ul>
+      <p>
+        Earlier policies (in Korean):
+        <a href="./privacy-2026-12-06.html"
+          >applied from December 6, 2026 to December 14, 2026</a
+        >
+        ·
+        <a href="./privacy-2026-11-18.html"
+          >applied from November 18, 2026 to December 5, 2026</a
+        >
+      </p>
+    </main>
+  </body>
+</html>
